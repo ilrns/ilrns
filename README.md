@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hi there, I'm Ye ilrns 👋
+
+- 🔭 I’m currently working on learning 
+- 🌱 I’m currently learning Chinese、Judgment And Data Analysis
+
 
 <!--
 **ilrns/ilrns** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
