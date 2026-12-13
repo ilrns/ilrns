@@ -1,7 +1,7 @@
 ## Hi there, I'm Ye ilrns 👋
 
 - 🔭 I’m currently working on learning 
-- 🌱 I’m currently learning Chinese、Judgment And Data Analysis
+- 🌱 I’m currently learning Chinese,Judgment,Data Analysis
 
 
 <!--
